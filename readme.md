@@ -5,7 +5,7 @@ Nexora AI is an enterprise-ready, multi-agent AI platform built using the **MERN
 ---
 ### 🔗 Live Link
 
-https://d3d95kwsm7a73p.cloudfront.net
+https://nexora-ai-iota-two.vercel.app/
 ---
 ## 📸 Screenshots & Preview
 
