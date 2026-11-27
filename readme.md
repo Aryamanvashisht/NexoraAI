@@ -99,6 +99,7 @@ https://nexora-ai-iota-two.vercel.app/
 ```bash
 cd Backend
 docker compose up -d
+redis in shared folder so start/stop the container using docker start/stop container-id
 ```
 
 ### 2. Configure Environment Variables (`.env`)
